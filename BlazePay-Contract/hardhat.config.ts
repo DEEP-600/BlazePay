@@ -11,7 +11,7 @@ const config: HardhatUserConfig = {
         enabled: true,
         runs: 200
       },
-      evmVersion: "london"
+      evmVersion: "cancun"
     }
   },
   networks: {
@@ -25,6 +25,14 @@ const config: HardhatUserConfig = {
       type: "http",
       url: "http://127.0.0.1:8545",
       chainId: 31337
+    },
+    blazepay: {
+      type: "http",
+      url: "http://127.0.0.1:9654/ext/bc/jg1JTtwAPsdnGjNQZwAGDxuqHTYhsuo4ZP3T14Kn77APtWFSi/rpc",
+      chainId: 20260309,
+      accounts: [
+        "56289e99c94b6912bfc12adc093c9b51124f0dc54ac7a766b2bc5ccf558d8027"
+      ]
     }
   }
 };
